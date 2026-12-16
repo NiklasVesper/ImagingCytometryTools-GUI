@@ -1,4 +1,4 @@
-# ImagingCytometryTools GUI (C++/Qt)
+# ImagingCytometryTools GUI Beta 1.0.0 (C++/Qt)
 
 A single desktop interface for the [ImagingCytometryTools](https://github.com/NiklasVesper/ImagingCytometryTools)
 pipeline. The analysis runs natively in C++; the former external CellProfiler
